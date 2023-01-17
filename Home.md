@@ -12,16 +12,12 @@ It documents previous and ongoing projects divided into areas:
 
 ## Health & Wellbeing
 * ### [CIVIC-HEALTH](https://github.com/NLAB-admin/projects/wiki/CIVIC-HEALTH)
-* ### CIVIC-FOOD
+* ### [CIVIC-FOOD]()
 * ### CIVIC-ENVIRONMENT
 
 ## Methods
 * ### Decision Making
 * ### [Explanation](https://github.com/NLAB-admin/projects/wiki/Explanation)
 * ### Bias & Representatitiveness
-
-[Health & Wellbeing](https://github.com/NLAB-admin/projects/wiki/Health-&-Wellbeing)
-
-[Methods](https://github.com/NLAB-admin/projects/wiki/Methods)
 
 
