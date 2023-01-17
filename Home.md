@@ -3,6 +3,11 @@ N/LAB is a centre of excellence at the University of Nottingham in behavioural a
 This is N/LAB projects wiki. 
 It documents previous and ongoing projects divided into areas:
 
+## International Development
+* CIVIC-HEALTH
+* CIVIC-FOOD
+* CIVIC-ENVIRONMENT
+
 [International Development](https://github.com/NLAB-admin/projects/wiki/International-Development)
 
 [Health & Wellbeing](https://github.com/NLAB-admin/projects/wiki/Health-&-Wellbeing)
