@@ -4,7 +4,9 @@ This is N/LAB projects wiki.
 It documents previous and ongoing projects divided into areas:
 
 [International Development](https://github.com/NLAB-admin/projects/wiki/International-Development)
+
 [Health & Wellbeing](https://github.com/NLAB-admin/projects/wiki/Health-&-Wellbeing)
+
 [Methods](https://github.com/NLAB-admin/projects/wiki/Methods)
 
 
