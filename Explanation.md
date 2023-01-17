@@ -4,8 +4,6 @@ Behavioural entropy as an individual difference construct: predicting spending a
 
 People: Neo Poon, Anya Skatova
 
-Links: pending
-
 Data: Boots
 
 Abstract: This paper first defines a form of normalised entropy and then investigates the relationships between entropy and spending, while also considering personality traits and shopping attitudes.
