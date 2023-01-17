@@ -2,4 +2,6 @@ N/LAB is a centre of excellence at the University of Nottingham in behavioural a
 
 This is N/LAB projects wiki with information about ongoing projects.
 
+[International Development](https://github.com/NLAB-admin/projects/wiki/International-Development)
+
 
