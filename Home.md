@@ -4,11 +4,19 @@ This is N/LAB projects wiki.
 It documents previous and ongoing projects divided into areas:
 
 ## International Development
+* BEADS
+* Modern Slavery
+* Other International
+
+## Health & Wellbeing
 * CIVIC-HEALTH
 * CIVIC-FOOD
 * CIVIC-ENVIRONMENT
 
-[International Development](https://github.com/NLAB-admin/projects/wiki/International-Development)
+## Methods
+* Decision Making
+* [Explanation](https://github.com/NLAB-admin/projects/wiki/Explanation)
+* Bias & Representatitiveness
 
 [Health & Wellbeing](https://github.com/NLAB-admin/projects/wiki/Health-&-Wellbeing)
 
