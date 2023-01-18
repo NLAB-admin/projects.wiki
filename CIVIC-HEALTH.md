@@ -28,12 +28,11 @@ Data: CIVIC
 
 Abstract: The CIVIC project aimed to improve understanding of COVID-19 outbreaks through the integration of retail OTC purchases from a large UK pharmaceutical provider with traditional public health data. Through the use of machine learning models, CIVIC developed models to forecast future incidences of COVID-19 and related deaths that could be deployed to improve public health surveillance and act as an early warning model to support local and national public health responses to future outbreaks.
 
-### [NLAB-shopping-data-disease](https://www.nlab.org.uk/project/shopping-data-disease/)
-Diagnosing Disease with Shopping Data.
+### Diagnosing Disease with Shopping Data
 
-People: James Goulding, Anya Skatova (Bristol)
+People:  Elizabeth Dolan, James Goulding, Anya Skatova (Bristol)
 
-Links: [Github](https://github.com/NLAB-admin/commercial-data-healthcare-predictions)
+Links: [Github](https://github.com/NLAB-admin/commercial-data-healthcare-predictions); [N/LAB-shopping-data-disease](https://www.nlab.org.uk/project/shopping-data-disease/)
 
 Data: Boots, CIVIC  (a tiny bit with Co-op and may use Tesco)
 
@@ -45,3 +44,16 @@ Papers:
 * [Dolan et al. 2022 BMC Medical Ethics](https://bmcmedethics.biomedcentral.com/articles/10.1186/s12910-022-00795-8)
 
 * [Dolan et al. 2022 JMIR Cancer](https://preprints.jmir.org/preprint/37141)
+
+### Stigma and Adherence to Asthma Medication
+Features of stigma and their impact on adherence to asthma medication
+
+People: Vanja Ljevar, James Goulding, and Alexa Spence
+
+Links: [N/LAB-asthma](https://www.nlab.org.uk/project/asthma/)
+
+Abstract: Stigma about asthma exists and it has been associated with low adherence to medication. However,  stigma has commonly been observed as an atomic, irreducible concept, which has most commonly been mentioned in qualitative studies. Stigma has been observed through the lens of a personal tragedy model, whereas stigma about asthma should not only be a problem for asthma patients as it is not rooted only within the scope of their perceptions.
+
+To address this, this study aims to uncover the underlying mechanisms of stigma by taking into account more granular stigma features and assess their individual association with adherence and how coping mechanisms affect each one of these relationships.
+
+[Survey](https://www.nlab.org.uk/wp-content/uploads/Asthma_Survey_Question_List.pdf)
