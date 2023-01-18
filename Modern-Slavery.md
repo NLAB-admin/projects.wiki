@@ -1,4 +1,13 @@
-### Brazil
+### RADAR
+Modelling Vulnerability to Slavery in Brazil
+
+People: Harry Marshall, James Goulding, Gavin Smith, Emily Wyman, Doreen Boyd
+
+Links: [Notion](https://www.notion.so/Slavery-Radar-Project-5174ce3217e644a49dfb71987425e755)
+
+Abstract: Despite the Brazilian anti-slavery infrastructure being one of the most developed globally, the number of individuals in some form of modern slavery in Brazil is estimated at 369,000. The country's current approach to combating slavery mainly involves inspections of industrial operations, typically farms, factories and businesses suspected of involvement in human trafficking. However, there are concerns that current efforts are determined by the competence of regional or state governance, as opposed to the rather limited federal response. Better identification and understanding of the environments, conditions and motivating factors that render individuals vulnerable of falling into slavery is required.
+
+In response to this, N/LAB has worked with private-sector data partners and the Rights Lab to model the environments which are perpetuating modern slavery in Brazil taking an inductive approach to elicit drivers of vulnerability in local populations.
 
 ### Tanzania
 Using mobile money data and call detail records to explore the risks of urban migration in Tanzania.
