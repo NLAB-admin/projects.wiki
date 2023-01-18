@@ -8,12 +8,12 @@ It documents previous and ongoing projects divided into areas:
 ## International Development
 * ### [BEADS](https://github.com/NLAB-admin/projects/wiki/BEADS)
 * ### [Modern Slavery](https://github.com/NLAB-admin/projects/wiki/Modern-Slavery)
-* ### Other International
+* ### [Other International](https://github.com/NLAB-admin/projects/wiki/Other-International)
 
 ## Health & Wellbeing
 * ### [CIVIC-HEALTH](https://github.com/NLAB-admin/projects/wiki/CIVIC-HEALTH)
 * ### [CIVIC-FOOD](https://github.com/NLAB-admin/projects/wiki/CIVIC-FOOD)
-* ### CIVIC-ENVIRONMENT
+* ### [CIVIC-ENVIRONMENT](https://github.com/NLAB-admin/projects/wiki/CIVIC-ENVIRONMENT)
 
 ## Methods
 * ### [Decision Making](https://github.com/NLAB-admin/projects/wiki/Decision-Making)
