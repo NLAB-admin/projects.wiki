@@ -16,7 +16,7 @@ It documents previous and ongoing projects divided into areas:
 * ### CIVIC-ENVIRONMENT
 
 ## Methods
-* ### Decision Making
+* ### [Decision Making](https://github.com/NLAB-admin/projects/wiki/Decision-Making)
 * ### [Explanation](https://github.com/NLAB-admin/projects/wiki/Explanation)
 * ### Bias & Representatitiveness
 
