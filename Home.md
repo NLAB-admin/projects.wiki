@@ -18,6 +18,6 @@ It documents previous and ongoing projects divided into areas:
 ## Methods
 * ### [Decision Making](https://github.com/NLAB-admin/projects/wiki/Decision-Making)
 * ### [Explanation](https://github.com/NLAB-admin/projects/wiki/Explanation)
-* ### Bias & Representatitiveness
+* ### [Bias & Representativeness](https://github.com/NLAB-admin/projects/wiki/Bias-&-Representativeness)
 
 
