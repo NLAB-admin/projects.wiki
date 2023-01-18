@@ -32,4 +32,12 @@ people’s social connections in Dar es Salaam before they moved (‘pull factor
 found to be most predictive, more so than traditional ‘push factors’ such as proxies for
 poverty in the migrant’s source region.
 
-Paper: [Lavelle-Hill et.al 2022 EPJ Data Science](https://link.springer.com/content/pdf/10.1140/epjds/s13688-022-00340-y.pdf)
+Papers: [Lavelle-Hill et al. 2022 EPJ Data Science](https://link.springer.com/content/pdf/10.1140/epjds/s13688-022-00340-y.pdf)
+
+### GSI Slavery Project 2020
+
+People: Rosa Lavelle-Hill, Todd Landman
+
+Links: [Notion](https://www.notion.so/nlabgavin/GSI-Slavery-Project-2020-f7768e065787442898193adb09e72ecc)
+
+
