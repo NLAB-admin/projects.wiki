@@ -6,7 +6,7 @@ This is N/LAB projects wiki.
 It documents previous and ongoing projects divided into areas:
 
 ## International Development
-* ### BEADS
+* ### [BEADS](https://github.com/NLAB-admin/projects/wiki/BEADS)
 * ### [Modern Slavery](https://github.com/NLAB-admin/projects/wiki/Modern-Slavery)
 * ### Other International
 
