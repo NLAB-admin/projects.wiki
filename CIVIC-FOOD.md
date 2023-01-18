@@ -13,11 +13,13 @@ Research Fellows: Gavin Long, Gregor Englemann;
 
 Web development: Robert Smith.
 
-Links: [Notion](https://www.notion.so/CIVIC-Food-9edce173a8054dfc8a15ccb3c6bb3b84)
+Links: [N/LAB-food-insecurity](https://www.nlab.org.uk/project/food-insecurity/); [Notion](https://www.notion.so/CIVIC-Food-9edce173a8054dfc8a15ccb3c6bb3b84)
 
 Data: CIVIC, coop
 
 Abstract: During initial stages, we developed a micro- and macro-nutrient lookup table for products sold in the past 27 months to Coop customers using an advanced nutritional database (Nutritics). This pairing of big data yielded a new opportunity to study relations between consumer behaviour, food-insecurity, and nutritional adequacy at fine-grained levels, which could then be mapped/modelled spatially and temporally across the UK, giving a unique window into the calorie and nutrient trade-offs made by the most deprived communities nationally.
+
+Papers: [Nica-Avram et al. 2021 Journal of Business Research](https://www.nlab.org.uk/project/food-insecurity/)
 
 ### Iodine
 Detecting dietary transitions from big grocery data.
