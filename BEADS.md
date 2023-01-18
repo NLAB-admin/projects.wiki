@@ -15,3 +15,11 @@ People: Rowland Seymour, David Sirl, Simon Preston, Maddy Ellis, Bertrand Perrat
 Links: [N/LAB-dar-es-salaam](https://www.nlab.org.uk/project/comparative-judgement-for-deprivation-in-dar-es-salaam/)
 
 Abstract: Locating deprived regions in developing countries is difficult due to the lack of official statistics and rapidly growing urban populations. To tackle this, we have developed a new comparative judgement method to map areas in developing countries where citizens are deprived or are at risk of gender based violence.
+
+### D-TREE
+Risk Modelling for Perinatal Mortality in Zanzibar (Z-Births Project)
+
+People: Katie Severn, James Goulding 
+
+Links: [Notion](https://www.notion.so/nlabgavin/Perinatal-Mortality-Project-3e47fc6782944e9b9e7ee37d0d243f17)
+
